@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+data/rooms/*.json
+data/user_bindings.json
+dist/

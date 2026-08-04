@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: love-diary
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.2
+      - key: RENDER_DATA_DIR
+        value: /persist
+    disk:
+      name: diary-data
+      mountPath: /persist
+      sizeGB: 1
